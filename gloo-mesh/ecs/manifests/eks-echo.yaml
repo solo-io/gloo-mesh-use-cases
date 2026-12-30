@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
       - name: eks-echo
-        image: gcr.io/istio-testing/app
+        image: docker.io/istio/app:1.32.2
         ports:
         - containerPort: 8080
 ---

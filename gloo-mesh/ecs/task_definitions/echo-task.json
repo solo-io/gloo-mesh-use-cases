@@ -11,7 +11,7 @@
     "containerDefinitions": [
       {
         "name": "echo-service",
-        "image": "gcr.io/istio-testing/app",
+        "image": "docker.io/istio/app:1.32.2",
         "memory": 512,
         "cpu": 256,
         "portMappings": [
